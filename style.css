@@ -320,6 +320,7 @@
     position:absolute;
     font-size:200px;
     font-weight:600;
+    margin-right:30px;
     color:white;
     z-index:10;
     /* display:none; */
@@ -339,6 +340,7 @@
   .project-number-left{
     left:-40px;
     top:-45px;
+    margin-left: 40px;
   }
 
   .project-content{
